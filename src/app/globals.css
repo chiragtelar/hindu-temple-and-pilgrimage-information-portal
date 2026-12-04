@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fffaf4;
+  --foreground: #29231f;
+  --theme-primary: #f47b20;
+  --theme-dark-saffron: #c65a0a;
+  --theme-secondary-orange: #ff9f43;
+  --theme-light-orange: #fff1e5;
+  --theme-white: #ffffff;
+  --theme-cream: #fffaf4;
+  --theme-primary-text: #29231f;
+  --theme-secondary-text: #746b64;
+  --theme-border: #f0e2d5;
+  --theme-success: #238636;
+  --theme-error: #dc2626;
+  --theme-shadow-soft: 0 8px 30px rgba(41, 35, 31, 0.08);
+  --theme-shadow-card: 0 4px 20px rgba(244, 123, 32, 0.08);
+  --theme-radius-card: 1rem;
+  --theme-radius-button: 0.75rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--theme-primary);
+  --color-dark-saffron: var(--theme-dark-saffron);
+  --color-secondary-orange: var(--theme-secondary-orange);
+  --color-light-orange: var(--theme-light-orange);
+  --color-white: var(--theme-white);
+  --color-cream: var(--theme-cream);
+  --color-primary-text: var(--theme-primary-text);
+  --color-secondary-text: var(--theme-secondary-text);
+  --color-border: var(--theme-border);
+  --color-success: var(--theme-success);
+  --color-error: var(--theme-error);
+  --font-heading: var(--font-playfair);
+  --font-sans: var(--font-inter);
+  --font-devanagari: var(--font-noto-devanagari);
+  --shadow-soft: var(--theme-shadow-soft);
+  --shadow-card: var(--theme-shadow-card);
+  --radius-card: var(--theme-radius-card);
+  --radius-button: var(--theme-radius-button);
+}
+
+* {
+  border-color: var(--theme-border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--theme-cream);
+  color: var(--theme-primary-text);
+  font-family: var(--font-inter), var(--font-noto-devanagari), system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-playfair), var(--font-noto-devanagari), serif;
+  color: var(--theme-primary-text);
+}
+
+.font-heading {
+  font-family: var(--font-playfair), var(--font-noto-devanagari), serif;
+}
+
+.font-devanagari {
+  font-family: var(--font-noto-devanagari), var(--font-inter), sans-serif;
+}
+
+.bg-saffron-gradient {
+  background-image: linear-gradient(
+    135deg,
+    var(--theme-light-orange) 0%,
+    var(--theme-cream) 45%,
+    var(--theme-white) 100%
+  );
+}
+
+.bg-hero-overlay {
+  background-image: linear-gradient(
+    120deg,
+    rgba(41, 35, 31, 0.72) 0%,
+    rgba(198, 90, 10, 0.45) 55%,
+    rgba(244, 123, 32, 0.25) 100%
+  );
+}
+
+.text-balance {
+  text-wrap: balance;
+}

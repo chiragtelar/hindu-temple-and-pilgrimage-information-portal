@@ -1,0 +1,576 @@
+{
+  "Meta": {
+    "siteName": "Teerth Bharat",
+    "tagline": "Hindu Temple & Pilgrimage Information Portal",
+    "description": "Explore sacred temples, pilgrimage circuits, Kumbh Mela and spiritual destinations across India in English, Hindi and Gujarati."
+  },
+  "Common": {
+    "learnMore": "Learn more",
+    "viewAll": "View all",
+    "viewDetails": "View details",
+    "readMore": "Read more",
+    "readLess": "Read less",
+    "explore": "Explore",
+    "search": "Search",
+    "clear": "Clear",
+    "apply": "Apply",
+    "reset": "Reset",
+    "close": "Close",
+    "open": "Open",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "loading": "Loading…",
+    "submit": "Submit",
+    "subscribe": "Subscribe",
+    "share": "Share",
+    "save": "Save",
+    "saved": "Saved",
+    "filters": "Filters",
+    "sortBy": "Sort by",
+    "showMore": "Show more",
+    "showLess": "Show less",
+    "menu": "Menu",
+    "skipToContent": "Skip to main content",
+    "getDirections": "Get directions",
+    "viewOnMap": "View on map",
+    "copyLink": "Copy link",
+    "linkCopied": "Link copied",
+    "gridView": "Grid view",
+    "listView": "List view",
+    "results": "{count, plural, =0 {No results} one {# result} other {# results}}",
+    "page": "Page {page} of {total}",
+    "all": "All",
+    "select": "Select",
+    "none": "None"
+  },
+  "Nav": {
+    "home": "Home",
+    "shaktiPeeth": "Shakti Peeth",
+    "jyotirlinga": "Jyotirlinga",
+    "charDham": "Char Dham",
+    "chotaCharDham": "Chota Char Dham",
+    "temples": "Temples",
+    "allTemples": "All temples",
+    "exploreByState": "Explore by state",
+    "kumbhMela": "Kumbh Mela",
+    "search": "Search",
+    "about": "About",
+    "contact": "Contact",
+    "mainNavigation": "Main navigation",
+    "mobileNavigation": "Mobile navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "categories": "Categories"
+  },
+  "Categories": {
+    "shakti-peeth": "Shakti Peeth",
+    "jyotirlinga": "Jyotirlinga",
+    "char-dham": "Char Dham",
+    "chota-char-dham": "Chota Char Dham",
+    "famous": "Famous Temples",
+    "ancient": "Ancient Temples",
+    "shiva": "Shiva Temples",
+    "vishnu": "Vishnu Temples",
+    "devi": "Devi Temples",
+    "hanuman": "Hanuman Temples",
+    "ganesh": "Ganesh Temples",
+    "other": "Other Temples"
+  },
+  "Circuits": {
+    "shakti-peeth": "Shakti Peeth circuit",
+    "jyotirlinga": "Jyotirlinga circuit",
+    "char-dham": "Char Dham circuit",
+    "chota-char-dham": "Chota Char Dham circuit",
+    "kumbh": "Kumbh Mela",
+    "general": "General pilgrimage"
+  },
+  "States": {
+    "uttar-pradesh": "Uttar Pradesh",
+    "uttarakhand": "Uttarakhand",
+    "gujarat": "Gujarat",
+    "maharashtra": "Maharashtra",
+    "tamil-nadu": "Tamil Nadu",
+    "odisha": "Odisha",
+    "kerala": "Kerala",
+    "rajasthan": "Rajasthan"
+  },
+  "Header": {
+    "logoAlt": "Teerth Bharat home",
+    "searchLabel": "Search temples",
+    "searchPlaceholder": "Search temples, deities, cities…"
+  },
+  "Footer": {
+    "about": "Your trusted guide to India's sacred temples and pilgrimage routes — history, significance, timings guidance and travel information in three languages.",
+    "categories": "Categories",
+    "destinations": "Destinations",
+    "quickLinks": "Quick links",
+    "followUs": "Follow us",
+    "kumbhCities": "Kumbh Mela cities",
+    "popularStates": "Popular states",
+    "copyright": "© {year} Teerth Bharat. All rights reserved.",
+    "disclaimerNote": "Timings, rituals and traditions vary. Please verify details with the temple authorities before you travel.",
+    "social": {
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram",
+      "youtube": "YouTube",
+      "x": "X (Twitter)"
+    },
+    "links": {
+      "about": "About us",
+      "contact": "Contact",
+      "privacy": "Privacy policy",
+      "disclaimer": "Disclaimer",
+      "search": "Search"
+    }
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Sacred journeys across India",
+      "title": "Discover India's sacred temples and pilgrimage routes",
+      "subtitle": "From the 12 Jyotirlingas to the Shakti Peeths and Kumbh Mela — plan your yatra with history, significance and travel guidance.",
+      "primaryCta": "Start exploring",
+      "secondaryCta": "Explore Kumbh Mela",
+      "searchPlaceholder": "Search by temple, deity or city"
+    },
+    "sections": {
+      "search": {
+        "title": "Find your next darshan",
+        "subtitle": "Search across thousands of temples, deities and cities."
+      },
+      "shaktiPeeth": {
+        "title": "Shakti Peeth",
+        "subtitle": "The sacred seats of the Divine Mother across the subcontinent."
+      },
+      "jyotirlinga": {
+        "title": "The 12 Jyotirlingas",
+        "subtitle": "Radiant lingams of Lord Shiva, revered across India."
+      },
+      "charDham": {
+        "title": "Char Dham",
+        "subtitle": "Badrinath, Dwarka, Puri and Rameswaram — the four great abodes."
+      },
+      "famous": {
+        "title": "Famous temples",
+        "subtitle": "Beloved shrines visited by millions of devotees every year."
+      },
+      "ancient": {
+        "title": "Ancient temples",
+        "subtitle": "Architectural marvels that have stood for centuries."
+      },
+      "byState": {
+        "title": "Explore by state",
+        "subtitle": "Browse temples and pilgrimage destinations state by state."
+      },
+      "popularPilgrimages": {
+        "title": "Popular pilgrimages",
+        "subtitle": "Plan a meaningful yatra with curated pilgrimage circuits."
+      },
+      "kumbh": {
+        "title": "Kumbh Mela",
+        "subtitle": "The world's largest spiritual gathering at Prayagraj, Haridwar, Ujjain and Nashik."
+      },
+      "festivals": {
+        "title": "Festivals",
+        "subtitle": "Celebrate Diwali, Holi, Navratri, Maha Shivaratri and more."
+      },
+      "recentlyAdded": {
+        "title": "Recently added",
+        "subtitle": "Newly published temple guides."
+      },
+      "guides": {
+        "title": "Pilgrimage guides",
+        "subtitle": "Practical tips for planning a peaceful and respectful yatra."
+      },
+      "newsletter": {
+        "title": "Stay connected",
+        "subtitle": "Get festival dates and new temple guides in your inbox."
+      }
+    }
+  },
+  "Search": {
+    "title": "Search temples",
+    "placeholder": "Search temples, deities, cities…",
+    "button": "Search",
+    "label": "Search",
+    "resultsFor": "Results for “{query}”",
+    "resultsCount": "{count, plural, =0 {No temples found} one {# temple found} other {# temples found}}",
+    "noResults": "No temples match your search.",
+    "suggestions": "Try a temple name, a deity such as Shiva or Vishnu, or a city like Varanasi.",
+    "popularSearches": "Popular searches"
+  },
+  "Filters": {
+    "title": "Filter temples",
+    "state": "State",
+    "city": "City",
+    "category": "Category",
+    "deity": "Deity",
+    "circuit": "Pilgrimage circuit",
+    "period": "Historical period",
+    "allStates": "All states",
+    "allCities": "All cities",
+    "allCategories": "All categories",
+    "allDeities": "All deities",
+    "allCircuits": "All circuits",
+    "allPeriods": "All periods",
+    "sort": {
+      "label": "Sort by",
+      "nameAsc": "Name (A–Z)",
+      "nameDesc": "Name (Z–A)",
+      "recent": "Recently added"
+    },
+    "activeFilters": "{count, plural, =0 {No active filters} one {# active filter} other {# active filters}}",
+    "clearAll": "Clear all filters",
+    "showing": "Showing {count} of {total} temples",
+    "searchPlaceholder": "Filter by temple name"
+  },
+  "Temple": {
+    "toc": {
+      "title": "On this page",
+      "navLabel": "Table of contents",
+      "overview": "Overview",
+      "history": "History",
+      "significance": "Religious significance",
+      "architecture": "Architecture",
+      "mythology": "Mythology",
+      "timings": "Timings",
+      "aarti": "Aarti schedule",
+      "festivals": "Festivals",
+      "travel": "How to reach",
+      "gallery": "Gallery",
+      "map": "Location & map",
+      "nearby": "Nearby attractions",
+      "faqs": "FAQs",
+      "related": "Related temples"
+    },
+    "mainDeity": "Main deity",
+    "state": "State",
+    "city": "City",
+    "address": "Address",
+    "location": "Location",
+    "lastVerified": "Last verified: {date}",
+    "sources": "Sources",
+    "traditionNotes": "Tradition notes",
+    "verifyLocally": "Timings and customs can change. Please verify with the temple office or official website before visiting.",
+    "noTimings": "Timings have not been published here. Please check with the temple authorities.",
+    "timings": {
+      "title": "Darshan timings",
+      "aartiTitle": "Aarti schedule",
+      "note": "Note"
+    },
+    "travel": {
+      "title": "Travel guide",
+      "nearestRailway": "Nearest railway station",
+      "nearestAirport": "Nearest airport",
+      "nearestBus": "Nearest bus stand",
+      "roadConnectivity": "Road connectivity",
+      "parking": "Parking",
+      "bestTimeToVisit": "Best time to visit"
+    },
+    "map": {
+      "title": "Map of {name}",
+      "unavailable": "Map location is not available for this temple."
+    },
+    "gallery": {
+      "title": "Photo gallery",
+      "openImage": "Open image {index}",
+      "image": "Image {current} of {total}",
+      "previous": "Previous image",
+      "next": "Next image",
+      "close": "Close gallery"
+    },
+    "bookmark": {
+      "add": "Bookmark this temple",
+      "remove": "Remove bookmark",
+      "added": "Saved to bookmarks",
+      "removed": "Removed from bookmarks"
+    },
+    "related": {
+      "title": "You may also like",
+      "subtitle": "More temples to explore."
+    },
+    "card": {
+      "viewTemple": "View {name}",
+      "featured": "Featured",
+      "new": "New"
+    }
+  },
+  "Kumbh": {
+    "title": "Kumbh Mela",
+    "subtitle": "Explore the history, bathing dates and travel guidance for the four Kumbh cities.",
+    "cities": {
+      "prayagraj": "Prayagraj",
+      "haridwar": "Haridwar",
+      "ujjain": "Ujjain",
+      "nashik": "Nashik"
+    },
+    "upcoming": "Upcoming events",
+    "history": "History",
+    "bathingDates": "Bathing dates",
+    "shahiSnan": "Shahi / Amrit Snan",
+    "akharas": "Akharas",
+    "rivers": "Sacred rivers",
+    "travel": "Travel guide",
+    "stay": "Where to stay",
+    "transport": "Getting around",
+    "guidelines": "Guidelines for pilgrims",
+    "faqs": "Frequently asked questions",
+    "viewCity": "Explore {city}",
+    "dateStatus": {
+      "historical": "Historical",
+      "officially_announced": "Officially announced",
+      "estimated": "Estimated"
+    },
+    "dateDisclaimer": "Dates marked as estimated may change. Always confirm with official announcements."
+  },
+  "Newsletter": {
+    "title": "Join our newsletter",
+    "subtitle": "Festival reminders, Kumbh updates and new temple guides — no spam.",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "subscribe": "Subscribe",
+    "subscribing": "Subscribing…",
+    "success": "Thank you! You are subscribed.",
+    "privacyNote": "We respect your privacy. Unsubscribe at any time.",
+    "errors": {
+      "required": "Please enter your email address.",
+      "invalid": "Please enter a valid email address."
+    }
+  },
+  "FAQ": {
+    "title": "Frequently asked questions",
+    "subtitle": "Quick answers for planning your visit."
+  },
+  "Share": {
+    "title": "Share this page",
+    "shareOn": "Share on {platform}",
+    "copyLink": "Copy link",
+    "linkCopied": "Link copied to clipboard",
+    "whatsapp": "WhatsApp",
+    "facebook": "Facebook",
+    "x": "X",
+    "email": "Email"
+  },
+  "Empty": {
+    "noTemples": "No temples found",
+    "noTemplesDescription": "We could not find any temples here yet. Please check back soon.",
+    "noResults": "No results found",
+    "noResultsDescription": "Try changing your search or clearing the filters.",
+    "resetFilters": "Reset filters",
+    "goHome": "Go to homepage",
+    "noBookmarks": "No saved temples yet",
+    "noBookmarksDescription": "Bookmark temples to find them here later."
+  },
+  "Errors": {
+    "title": "Something went wrong",
+    "description": "An unexpected error occurred while loading this section. Please try again.",
+    "retry": "Try again",
+    "goHome": "Go to homepage"
+  },
+  "Breadcrumb": {
+    "label": "Breadcrumb",
+    "home": "Home",
+    "temples": "Temples",
+    "search": "Search",
+    "states": "States"
+  },
+  "Languages": {
+    "label": "Language",
+    "select": "Select language",
+    "en": "English",
+    "hi": "हिन्दी",
+    "gu": "ગુજરાતી",
+    "short": {
+      "en": "EN",
+      "hi": "HI",
+      "gu": "GU"
+    }
+  },
+  "HomeExtra": {
+    "searchHint": "Popular: Kashi Vishwanath, Somnath, Vaishno Devi, Kedarnath",
+    "templesCount": "{count, plural, one {# temple} other {# temples}}",
+    "explore": "Explore",
+    "guides": {
+      "shaktiPeeth": {
+        "title": "Shakti Peeth pilgrimage guide",
+        "description": "Understand the legend of the Shakti Peeths and how to plan a respectful circuit."
+      },
+      "jyotirlinga": {
+        "title": "Jyotirlinga yatra planner",
+        "description": "Plan a journey across the twelve radiant lingams of Lord Shiva."
+      },
+      "kumbh": {
+        "title": "Kumbh Mela travel guide",
+        "description": "Dates, bathing days, stay and crowd tips for the four Kumbh cities."
+      },
+      "chotaCharDham": {
+        "title": "Chota Char Dham in the Himalayas",
+        "description": "Yamunotri, Gangotri, Kedarnath and Badrinath — season, route and preparation tips."
+      }
+    },
+    "festivalLink": "Related temple",
+    "typicalPeriod": "Typical period"
+  },
+  "Listing": {
+    "count": "{count, plural, =0 {No temples} one {# temple} other {# temples}}",
+    "filteredCount": "Showing {shown} of {total} temples",
+    "noteLabel": "Good to know",
+    "hub": {
+      "title": "Explore temples",
+      "subtitle": "Browse temples by tradition, deity, historical significance and state.",
+      "categories": "Browse by category",
+      "states": "Browse by state"
+    },
+    "state": {
+      "title": "Temples in {state}",
+      "subtitle": "{count, plural, one {# temple} other {# temples}} to explore in {state}.",
+      "metaDescription": "Discover temples and pilgrimage sites in {state} — history, significance and travel guidance."
+    },
+    "charDhamNote": {
+      "title": "Char Dham vs Chota Char Dham",
+      "body": "The traditional Char Dham — Badrinath, Dwarka, Puri and Rameswaram — are four great abodes of Vishnu in the four directions of India, said to have been established by Adi Shankaracharya. The Chota Char Dham — Yamunotri, Gangotri, Kedarnath and Badrinath — is a separate Himalayan circuit in Uttarakhand.",
+      "link": "See Chota Char Dham"
+    },
+    "chotaCharDhamNote": {
+      "title": "Chota Char Dham vs Char Dham",
+      "body": "The Chota Char Dham — Yamunotri, Gangotri, Kedarnath and Badrinath — is a Himalayan pilgrimage circuit in Uttarakhand, open mostly from spring to autumn. It is different from the traditional Char Dham of Badrinath, Dwarka, Puri and Rameswaram spread across India.",
+      "link": "See traditional Char Dham"
+    },
+    "descriptions": {
+      "shakti-peeth": "Sacred seats of the Divine Mother, linked with the legend of Sati across the Indian subcontinent.",
+      "jyotirlinga": "The twelve self-manifested radiant lingams of Lord Shiva, revered across India.",
+      "char-dham": "Badrinath, Dwarka, Puri and Rameswaram — the four great abodes of the traditional Char Dham yatra.",
+      "chota-char-dham": "Yamunotri, Gangotri, Kedarnath and Badrinath — the Himalayan pilgrimage circuit of Uttarakhand.",
+      "famous": "Beloved shrines visited by millions of devotees every year.",
+      "ancient": "Architectural marvels and living traditions that have stood for centuries.",
+      "shiva": "Temples dedicated to Lord Shiva and his many forms.",
+      "vishnu": "Temples dedicated to Lord Vishnu and his avatars.",
+      "devi": "Temples dedicated to the Divine Mother in her many forms.",
+      "hanuman": "Temples dedicated to Lord Hanuman, symbol of devotion and strength.",
+      "ganesh": "Temples dedicated to Lord Ganesha, the remover of obstacles.",
+      "other": "More temples and pilgrimage sites worth exploring across India."
+    }
+  },
+  "TemplePage": {
+    "alsoKnownAs": "Also known as",
+    "overview": "Overview",
+    "traditionNotes": "Tradition notes",
+    "sourcesNote": "Information is compiled from traditional accounts and public sources. Please verify details locally.",
+    "jumpTo": "Jump to",
+    "category": "Category",
+    "fullAddress": "Address"
+  },
+  "KumbhPage": {
+    "eventsTitle": "Kumbh Mela events",
+    "cityEvents": "Events in {city}",
+    "overview": "Overview",
+    "significance": "Significance",
+    "noEvents": "No events are listed for this city yet.",
+    "year": "Year",
+    "dates": "Dates",
+    "datesTbd": "Dates to be announced",
+    "type": "Type",
+    "river": "River",
+    "allCities": "All Kumbh cities",
+    "upcomingTitle": "Upcoming & estimated events",
+    "historicalTitle": "Past events",
+    "mythologyTitle": "Why four cities?"
+  },
+  "SearchPage": {
+    "emptyQuery": "Type a temple name, deity or city to start searching.",
+    "showingAll": "Showing all temples",
+    "browseCategories": "Or browse by category"
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for may have moved or does not exist. Try searching for a temple or return to the homepage.",
+    "home": "Go to homepage",
+    "search": "Search temples"
+  },
+  "About": {
+    "title": "About Teerth Bharat",
+    "subtitle": "A multilingual guide to India's sacred temples, pilgrimage circuits and Kumbh Mela.",
+    "mission": {
+      "title": "Our mission",
+      "body": "Teerth Bharat brings together history, religious significance, timings guidance and travel information for temples across India so that devotees can plan meaningful and respectful yatras in English, Hindi and Gujarati."
+    },
+    "content": {
+      "title": "How we compile content",
+      "body": "Entries are prepared from traditional accounts, public references and temple-related sources. Where traditions differ, we say so. Timings, rituals and festival dates change, so we encourage visitors to verify details with temple authorities before travelling."
+    },
+    "languages": {
+      "title": "Three languages",
+      "body": "Every page is available in English, Hindi and Gujarati. Use the language selector in the header to switch at any time."
+    },
+    "feedback": {
+      "title": "Share feedback",
+      "body": "Found an error or want to suggest a temple? We would love to hear from you.",
+      "cta": "Contact us"
+    }
+  },
+  "Contact": {
+    "title": "Contact us",
+    "subtitle": "Questions, corrections or temple suggestions — send us a message.",
+    "name": "Your name",
+    "email": "Email address",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send message",
+    "sending": "Sending…",
+    "success": "Thank you! Your message has been received.",
+    "errors": {
+      "nameRequired": "Please enter your name.",
+      "emailInvalid": "Please enter a valid email address.",
+      "subjectRequired": "Please enter a subject.",
+      "messageShort": "Please write at least 10 characters."
+    },
+    "info": {
+      "title": "Before you write",
+      "body": "For temple timings, bookings or darshan passes, please contact the temple authorities directly — we are an information portal and cannot make bookings."
+    }
+  },
+  "Privacy": {
+    "title": "Privacy policy",
+    "subtitle": "How Teerth Bharat handles your information.",
+    "sections": {
+      "collect": {
+        "title": "Information we collect",
+        "body": "We do not require an account. If you contact us or subscribe to the newsletter we receive the details you submit, such as your name and email address."
+      },
+      "local": {
+        "title": "Data stored on your device",
+        "body": "Bookmarks are saved in your browser's local storage on your device. They are not sent to our servers."
+      },
+      "thirdParty": {
+        "title": "Third-party content",
+        "body": "Pages may embed maps or link to social platforms. These services have their own privacy policies."
+      },
+      "contact": {
+        "title": "Your choices",
+        "body": "You can unsubscribe from emails at any time and clear browser storage to remove bookmarks. Contact us for any privacy questions."
+      }
+    }
+  },
+  "Disclaimer": {
+    "title": "Disclaimer",
+    "subtitle": "Please read before relying on information from this site.",
+    "sections": {
+      "accuracy": {
+        "title": "Accuracy of information",
+        "body": "We make reasonable efforts to keep information accurate, but temple timings, rituals, entry rules and travel conditions change frequently. Always verify with temple authorities before you travel."
+      },
+      "dates": {
+        "title": "Festival and Kumbh dates",
+        "body": "Festival dates follow the lunar calendar and vary every year. Kumbh Mela dates marked as estimated are not official; rely on government announcements."
+      },
+      "traditions": {
+        "title": "Traditions and beliefs",
+        "body": "Hindu traditions vary by region and sampradaya. Content reflects widely held accounts and may differ from local practice."
+      },
+      "external": {
+        "title": "External links",
+        "body": "We are not responsible for the content of external websites linked from this portal."
+      }
+    }
+  }
+}
