@@ -98,7 +98,8 @@
   "Header": {
     "logoAlt": "તીર્થ ભારત હોમ",
     "searchLabel": "મંદિરો શોધો",
-    "searchPlaceholder": "મંદિર, દેવતા, શહેર શોધો…"
+    "searchPlaceholder": "મંદિર, દેવતા, શહેર શોધો…",
+    "searchPlaceholderShort": "મંદિર શોધો…"
   },
   "Footer": {
     "about": "ભારતના પવિત્ર મંદિરો અને તીર્થ માર્ગો માટે તમારો વિશ્વસનીય માર્ગદર્શક — ત્રણ ભાષાઓમાં ઇતિહાસ, મહત્ત્વ, સમય અંગે માર્ગદર્શન અને મુસાફરી માહિતી.",
@@ -132,6 +133,23 @@
       "primaryCta": "શોધ શરૂ કરો",
       "secondaryCta": "કુંભ મેળો જુઓ",
       "searchPlaceholder": "મંદિર, દેવતા કે શહેરના નામથી શોધો"
+    },
+    "categories": {
+      "title": "શ્રેણી મુજબ શોધો",
+      "subtitle": "વર્તુળ પર ટેપ કરો અને તે તીર્થ યાદી ખોલો.",
+      "shaktiPeeth": "શક્તિપીઠ",
+      "jyotirlinga": "જ્યોતિર્લિંગ",
+      "charDham": "ચાર ધામ",
+      "chotaCharDham": "છોટા ચાર ધામ",
+      "famous": "પ્રસિદ્ધ",
+      "ancient": "પ્રાચીન",
+      "shiva": "શિવ",
+      "vishnu": "વિષ્ણુ",
+      "devi": "દેવી",
+      "hanuman": "હનુમાન",
+      "ganesh": "ગણેશ",
+      "kumbhMela": "કુંભ મેળો",
+      "exploreIndia": "ભારત શોધો"
     },
     "sections": {
       "search": {

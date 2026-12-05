@@ -222,8 +222,8 @@ export async function TempleDetailView({ temple, locale }: TempleDetailViewProps
         <ShareButtons url={url} title={name} />
       </div>
 
-      <div className="mx-auto grid max-w-7xl gap-8 px-4 pb-12 sm:px-6 lg:grid-cols-[minmax(0,1fr)_16rem] lg:px-8">
-        <aside className="lg:order-2">
+      <div className="mx-auto grid max-w-7xl gap-8 px-4 pb-16 sm:px-6 lg:grid-cols-[minmax(0,1fr)_16rem] lg:items-start lg:px-8">
+        <aside className="lg:sticky lg:top-24 lg:order-2 lg:self-start">
           <TableOfContents items={toc} />
         </aside>
 
@@ -343,6 +343,8 @@ export async function TempleDetailView({ temple, locale }: TempleDetailViewProps
 
           <FAQSection items={faqs} id="faqs" />
 
+          <RelatedTemples temple={temple} id="related" />
+
           <footer className="space-y-2 rounded-card border border-border bg-white p-5 text-sm text-secondary-text">
             <p>{t("Temple.lastVerified", { date: temple.lastVerified })}</p>
             <p>{t("TemplePage.sourcesNote")}</p>
@@ -371,16 +373,16 @@ export async function TempleDetailView({ temple, locale }: TempleDetailViewProps
               </div>
             )}
           </footer>
-        </div>
-      </div>
 
-      <div className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
-        <RelatedTemples temple={temple} id="related" />
-        <p className="mt-8 text-sm">
-          <Link href={categoryRoute(primary)} className="font-medium text-primary hover:text-dark-saffron hover:underline">
-            ← {categoryLabel}
-          </Link>
-        </p>
+          <p className="text-sm">
+            <Link
+              href={categoryRoute(primary)}
+              className="font-medium text-primary hover:text-dark-saffron hover:underline"
+            >
+              ← {categoryLabel}
+            </Link>
+          </p>
+        </div>
       </div>
     </article>
   );

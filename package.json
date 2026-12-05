@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "scaffold:images": "node scripts/scaffold-assets.mjs"
+    "scaffold:images": "node scripts/scaffold-assets.mjs",
+    "images:download": "node scripts/download-real-images.mjs",
+    "images:expand": "node scripts/expand-image-pool.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.10",

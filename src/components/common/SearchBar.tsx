@@ -60,7 +60,7 @@ export function SearchBar({
         className={cn(
           "pl-10",
           isHeader
-            ? "h-10 rounded-full bg-white"
+            ? "h-9 rounded-full border-border bg-white px-3 text-sm placeholder:text-secondary-text/80"
             : "h-14 rounded-full pl-12 pr-32 text-base shadow-soft"
         )}
       />

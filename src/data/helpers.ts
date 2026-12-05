@@ -58,11 +58,11 @@ export function imagePaths(
   const base = `/images/${category}/${slug}`;
   const gallery = Array.from({ length: count }, (_, i) => {
     const n = String(i + 1).padStart(2, "0");
-    return `${base}/gallery-${n}.svg`;
+    return `${base}/gallery-${n}.jpg`;
   });
   return {
-    coverImage: `${base}/cover.svg`,
-    gallery: [`${base}/cover.svg`, ...gallery],
+    coverImage: `${base}/cover.jpg`,
+    gallery: [`${base}/cover.jpg`, ...gallery],
   };
 }
 

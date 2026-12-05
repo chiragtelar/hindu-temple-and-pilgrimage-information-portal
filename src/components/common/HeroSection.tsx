@@ -21,7 +21,7 @@ export function HeroSection({
   title,
   subtitle,
   eyebrow,
-  image = "/images/common/hero.svg",
+  image = "/images/common/hero.jpg",
   imageAlt = "",
   size = "default",
   align = "left",

@@ -98,7 +98,8 @@
   "Header": {
     "logoAlt": "तीर्थ भारत मुखपृष्ठ",
     "searchLabel": "मंदिर खोजें",
-    "searchPlaceholder": "मंदिर, देवता, शहर खोजें…"
+    "searchPlaceholder": "मंदिर, देवता, शहर खोजें…",
+    "searchPlaceholderShort": "मंदिर खोजें…"
   },
   "Footer": {
     "about": "भारत के पवित्र मंदिरों और तीर्थ मार्गों के लिए आपका भरोसेमंद मार्गदर्शक — तीन भाषाओं में इतिहास, महत्व, समय संबंधी मार्गदर्शन और यात्रा जानकारी।",
@@ -132,6 +133,23 @@
       "primaryCta": "खोज शुरू करें",
       "secondaryCta": "कुंभ मेला देखें",
       "searchPlaceholder": "मंदिर, देवता या शहर के नाम से खोजें"
+    },
+    "categories": {
+      "title": "श्रेणी के अनुसार खोजें",
+      "subtitle": "किसी वृत्त पर टैप करें और उस तीर्थ सूची पर जाएँ।",
+      "shaktiPeeth": "शक्तिपीठ",
+      "jyotirlinga": "ज्योतिर्लिंग",
+      "charDham": "चार धाम",
+      "chotaCharDham": "छोटा चार धाम",
+      "famous": "प्रसिद्ध",
+      "ancient": "प्राचीन",
+      "shiva": "शिव",
+      "vishnu": "विष्णु",
+      "devi": "देवी",
+      "hanuman": "हनुमान",
+      "ganesh": "गणेश",
+      "kumbhMela": "कुंभ मेला",
+      "exploreIndia": "भारत खोजें"
     },
     "sections": {
       "search": {

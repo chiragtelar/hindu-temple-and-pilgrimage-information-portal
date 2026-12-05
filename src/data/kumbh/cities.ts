@@ -2,9 +2,9 @@ import { L, LA } from "@/data/helpers";
 import type { KumbhCity } from "@/types/kumbh";
 
 const gallery = (slug: string) => [
-  `/images/kumbh-mela/${slug}/cover.svg`,
-  `/images/kumbh-mela/${slug}/gallery-01.svg`,
-  `/images/kumbh-mela/${slug}/gallery-02.svg`,
+  `/images/kumbh-mela/${slug}/cover.jpg`,
+  `/images/kumbh-mela/${slug}/gallery-01.jpg`,
+  `/images/kumbh-mela/${slug}/gallery-02.jpg`,
 ];
 
 const COMMON_GUIDELINES = {
@@ -66,7 +66,7 @@ export const kumbhCities: KumbhCity[] = [
       "पुराण कथा के अनुसार समुद्र मंथन में अमृत की बूँदें चार स्थानों — प्रयागराज, हरिद्वार, उज्जैन और नाशिक — पर गिरीं, और बृहस्पति, सूर्य व चंद्र की खगोलीय स्थितियों से जुड़े लगभग बारह वर्ष के चक्र में इन स्थलों पर कुंभ होता है। शुभ तिथियों पर संगम में स्नान से पाप-शुद्धि और मोक्ष में सहायता मानी जाती है। अखाड़ों का अमृत स्नान प्रमुख आकर्षण है।",
       "પુરાણ કથા મુજબ સમુદ્રમંથનમાં અમૃતનાં ટીપાં ચાર સ્થળે — પ્રયાગરાજ, હરિદ્વાર, ઉજ્જૈન અને નાશિક — પડ્યાં, અને ગુરુ, સૂર્ય તથા ચંદ્રની ખગોળીય સ્થિતિ સાથે જોડાયેલા લગભગ બાર વર્ષના ચક્રમાં આ સ્થળોએ કુંભ યોજાય છે. શુભ તિથિઓએ સંગમમાં સ્નાનથી પાપશુદ્ધિ અને મોક્ષમાં સહાય મનાય છે. અખાડાઓનું અમૃત સ્નાન મુખ્ય આકર્ષણ છે."
     ),
-    coverImage: "/images/kumbh-mela/prayagraj/cover.svg",
+    coverImage: "/images/kumbh-mela/prayagraj/cover.jpg",
     gallery: gallery("prayagraj"),
     travelGuide: L(
       "Plan around the official bathing calendar, as the main snan days draw the largest crowds. Local authorities typically set up temporary townships, ghats and sector-wise facilities for large festivals; check the official portal for maps, shuttle services and restricted zones.",
@@ -145,7 +145,7 @@ export const kumbhCities: KumbhCity[] = [
       "पुराण कथा के अनुसार समुद्र मंथन में अमृत की बूँदें चार स्थानों पर गिरीं, और बृहस्पति, सूर्य व चंद्र की स्थितियों से जुड़े लगभग बारह वर्ष के चक्र में कुंभ होता है। हरिद्वार में हर की पौड़ी का ब्रह्म कुंड परंपरा में अमृत-पतन से जोड़ा जाता है, इसलिए कुंभ काल में यहाँ स्नान विशेष पुण्यदायी माना जाता है।",
       "પુરાણ કથા મુજબ સમુદ્રમંથનમાં અમૃતનાં ટીપાં ચાર સ્થળે પડ્યાં, અને ગુરુ, સૂર્ય તથા ચંદ્રની સ્થિતિ સાથે જોડાયેલા લગભગ બાર વર્ષના ચક્રમાં કુંભ યોજાય છે. હરિદ્વારમાં હર કી પૌડીનો બ્રહ્મ કુંડ પરંપરામાં અમૃત-પતન સાથે જોડાય છે, તેથી કુંભ કાળમાં અહીં સ્નાન વિશેષ પુણ્યદાયી મનાય છે."
     ),
-    coverImage: "/images/kumbh-mela/haridwar/cover.svg",
+    coverImage: "/images/kumbh-mela/haridwar/cover.jpg",
     gallery: gallery("haridwar"),
     travelGuide: L(
       "Haridwar is compact and easily combined with Rishikesh and the Char Dham gateway. During Kumbh periods, plan for crowd-controlled ghat entry, restricted traffic zones and special arrangements announced by the Mela administration.",
@@ -224,7 +224,7 @@ export const kumbhCities: KumbhCity[] = [
       "पुराण कथा के अनुसार समुद्र मंथन में अमृत की बूँदें चार स्थानों पर गिरीं, और बृहस्पति, सूर्य व चंद्र की स्थितियों से जुड़े लगभग बारह वर्ष के चक्र में कुंभ होता है। उज्जैन को प्राचीन भारतीय खगोलीय गणना का 'नाभि-स्थल' भी माना जाता है, जिससे सिंहस्थ को अतिरिक्त खगोलीय आयाम मिलता है।",
       "પુરાણ કથા મુજબ સમુદ્રમંથનમાં અમૃતનાં ટીપાં ચાર સ્થળે પડ્યાં, અને ગુરુ, સૂર્ય તથા ચંદ્રની સ્થિતિ સાથે જોડાયેલા લગભગ બાર વર્ષના ચક્રમાં કુંભ યોજાય છે. ઉજ્જૈનને પ્રાચીન ભારતીય ખગોળીય ગણતરીનું 'નાભિ-સ્થળ' પણ ગણવામાં આવે છે, જેથી સિંહસ્થને વધારાનું ખગોળીય પરિમાણ મળે છે."
     ),
-    coverImage: "/images/kumbh-mela/ujjain/cover.svg",
+    coverImage: "/images/kumbh-mela/ujjain/cover.jpg",
     gallery: gallery("ujjain"),
     travelGuide: L(
       "Ujjain combines well with Omkareshwar and Indore in one trip. During Simhastha, expect sector-wise arrangements and designated bathing zones on the Shipra; follow notices from the Mela authority.",
@@ -303,7 +303,7 @@ export const kumbhCities: KumbhCity[] = [
       "पुराण कथा के अनुसार समुद्र मंथन में अमृत की बूँदें चार स्थानों पर गिरीं, और बृहस्पति, सूर्य व चंद्र की स्थितियों से जुड़े लगभग बारह वर्ष के चक्र में कुंभ होता है। नाशिक में रामकुंड मुख्य स्नान स्थल है और त्र्यंबकेश्वर में कुशावर्त कुंड प्रमुख स्नान कुंड है।",
       "પુરાણ કથા મુજબ સમુદ્રમંથનમાં અમૃતનાં ટીપાં ચાર સ્થળે પડ્યાં, અને ગુરુ, સૂર્ય તથા ચંદ્રની સ્થિતિ સાથે જોડાયેલા લગભગ બાર વર્ષના ચક્રમાં કુંભ યોજાય છે. નાશિકમાં રામકુંડ મુખ્ય સ્નાન સ્થળ છે અને ત્ર્યંબકેશ્વરમાં કુશાવર્ત કુંડ મુખ્ય સ્નાન કુંડ છે."
     ),
-    coverImage: "/images/kumbh-mela/nashik/cover.svg",
+    coverImage: "/images/kumbh-mela/nashik/cover.jpg",
     gallery: gallery("nashik"),
     travelGuide: L(
       "Nashik is well connected to Mumbai and Pune, and Trimbakeshwar is a short drive away. During the Simhastha, plan for separate bathing zones at Nashik and Trimbakeshwar and follow official traffic plans.",

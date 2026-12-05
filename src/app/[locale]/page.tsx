@@ -8,6 +8,7 @@ import { HeroSection } from "@/components/common/HeroSection";
 import { Newsletter } from "@/components/common/Newsletter";
 import { SearchBar } from "@/components/common/SearchBar";
 import { SectionHeader } from "@/components/common/SectionHeader";
+import { CategoryCircles } from "@/components/home/CategoryCircles";
 import { TempleGrid } from "@/components/temple/TempleGrid";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
@@ -90,7 +91,7 @@ export default async function HomePage({ params }: LocaleParams) {
   const recent = getRecentlyAddedTemples(4);
 
   return (
-    <>
+    <div className="pb-[5.25rem] md:pb-0">
       {/* 1. Hero */}
       <HeroSection
         eyebrow={t("Home.hero.eyebrow")}
@@ -116,6 +117,9 @@ export default async function HomePage({ params }: LocaleParams) {
           </div>
         </div>
       </HeroSection>
+
+      {/* Category circles — quick links to listing pages */}
+      <CategoryCircles />
 
       {/* 2. Search teaser */}
       <Band labelledBy="home-search" tinted>
@@ -386,6 +390,6 @@ export default async function HomePage({ params }: LocaleParams) {
       <Band>
         <Newsletter />
       </Band>
-    </>
+    </div>
   );
 }

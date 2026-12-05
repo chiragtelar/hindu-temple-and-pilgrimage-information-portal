@@ -98,7 +98,8 @@
   "Header": {
     "logoAlt": "Teerth Bharat home",
     "searchLabel": "Search temples",
-    "searchPlaceholder": "Search temples, deities, cities…"
+    "searchPlaceholder": "Search temples, deities, cities…",
+    "searchPlaceholderShort": "Search temples…"
   },
   "Footer": {
     "about": "Your trusted guide to India's sacred temples and pilgrimage routes — history, significance, timings guidance and travel information in three languages.",
@@ -132,6 +133,23 @@
       "primaryCta": "Start exploring",
       "secondaryCta": "Explore Kumbh Mela",
       "searchPlaceholder": "Search by temple, deity or city"
+    },
+    "categories": {
+      "title": "Explore by category",
+      "subtitle": "Tap a circle to open that sacred circuit or temple list.",
+      "shaktiPeeth": "Shakti Peeth",
+      "jyotirlinga": "Jyotirlinga",
+      "charDham": "Char Dham",
+      "chotaCharDham": "Chota Char Dham",
+      "famous": "Famous",
+      "ancient": "Ancient",
+      "shiva": "Shiva",
+      "vishnu": "Vishnu",
+      "devi": "Devi",
+      "hanuman": "Hanuman",
+      "ganesh": "Ganesh",
+      "kumbhMela": "Kumbh Mela",
+      "exploreIndia": "Explore India"
     },
     "sections": {
       "search": {

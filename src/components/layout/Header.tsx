@@ -25,7 +25,7 @@ export function Header() {
         {common("skipToContent")}
       </a>
 
-      <div className="mx-auto flex h-16 max-w-7xl items-center gap-2 px-4 sm:px-6 lg:gap-4 lg:px-8">
+      <div className="mx-auto flex h-16 max-w-7xl items-center gap-3 px-4 sm:px-6 lg:gap-5 lg:px-8">
         <Suspense fallback={<Skeleton className="size-10 lg:hidden" />}>
           <MobileNavigation className="lg:hidden" />
         </Suspense>
@@ -38,23 +38,27 @@ export function Header() {
           <span className="flex size-9 items-center justify-center rounded-full bg-primary text-white">
             <Flower2 className="size-5" aria-hidden="true" />
           </span>
-          <span className="font-heading text-xl font-semibold leading-none text-primary-text">
+          <span className="font-heading text-lg font-semibold leading-none text-primary-text sm:text-xl">
             {meta("siteName")}
           </span>
         </Link>
 
-        <Suspense fallback={<div className="hidden flex-1 lg:block" />}>
-          <MainNavigation className="ml-2 hidden lg:block" />
+        <Suspense fallback={<div className="hidden min-w-0 flex-1 lg:block" />}>
+          <MainNavigation className="hidden min-w-0 flex-1 justify-center lg:flex" />
         </Suspense>
 
-        <div className="ml-auto flex items-center gap-2">
-          <SearchBar variant="header" className="hidden w-48 md:flex xl:w-72" />
-          <Button asChild variant="ghost" size="icon" className="md:hidden">
+        <div className="ml-auto flex shrink-0 items-center gap-2">
+          <SearchBar
+            variant="header"
+            placeholder={t("searchPlaceholderShort")}
+            className="hidden w-40 lg:flex xl:w-44"
+          />
+          <Button asChild variant="ghost" size="icon" className="lg:hidden">
             <Link href="/search" aria-label={nav("search")}>
               <Search className="size-5" aria-hidden="true" />
             </Link>
           </Button>
-          <Suspense fallback={<Skeleton className="h-9 w-16 rounded-full" />}>
+          <Suspense fallback={<Skeleton className="h-9 w-14 rounded-full" />}>
             <LanguageSelector />
           </Suspense>
         </div>

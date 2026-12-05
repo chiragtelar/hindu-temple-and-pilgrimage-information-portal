@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState, type MouseEvent } from "react";
 import { List } from "lucide-react";
 import { useTranslations } from "next-intl";
 
@@ -23,44 +23,109 @@ interface TableOfContentsProps {
   className?: string;
 }
 
+/** Offset from top of viewport used to decide the "current" section (header + spacing). */
+const SCROLL_OFFSET = 120;
+
+function getSectionElements(ids: string[]): HTMLElement[] {
+  return ids
+    .map((id) => document.getElementById(id))
+    .filter((el): el is HTMLElement => el !== null);
+}
+
+/** Pick the last section whose top has crossed the scroll offset line. */
+function resolveActiveId(ids: string[]): string | undefined {
+  const elements = getSectionElements(ids);
+  if (elements.length === 0) return ids[0];
+
+  let current = elements[0]?.id;
+  for (const el of elements) {
+    const top = el.getBoundingClientRect().top;
+    if (top - SCROLL_OFFSET <= 1) {
+      current = el.id;
+    } else {
+      break;
+    }
+  }
+
+  // Near page bottom: force last section active so Related/FAQs still highlight.
+  const scrollBottom = window.scrollY + window.innerHeight;
+  const docHeight = document.documentElement.scrollHeight;
+  if (docHeight - scrollBottom < 80) {
+    return elements[elements.length - 1]?.id ?? current;
+  }
+
+  return current;
+}
+
 function useActiveSection(ids: string[]) {
   const [activeId, setActiveId] = useState<string | undefined>(ids[0]);
   const key = ids.join("|");
 
-  useEffect(() => {
-    const elements = key
-      .split("|")
-      .filter(Boolean)
-      .map((id) => document.getElementById(id))
-      .filter((el): el is HTMLElement => el !== null);
-    if (elements.length === 0) return;
-
-    const visible = new Map<string, number>();
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          if (entry.isIntersecting) visible.set(entry.target.id, entry.boundingClientRect.top);
-          else visible.delete(entry.target.id);
-        }
-        if (visible.size > 0) {
-          const [topmost] = [...visible.entries()].sort((a, b) => a[1] - b[1])[0];
-          setActiveId(topmost);
-        }
-      },
-      // Active zone: top 20%..60% of the viewport
-      { rootMargin: "-20% 0px -40% 0px", threshold: 0 }
-    );
-    elements.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
+  const syncFromScroll = useCallback(() => {
+    const next = resolveActiveId(key.split("|").filter(Boolean));
+    setActiveId((prev) => (prev === next ? prev : next));
   }, [key]);
 
-  return activeId;
+  useEffect(() => {
+    if (!key) return;
+
+    // Honor hash on load / when navigating to an anchor.
+    const applyHash = () => {
+      const hash = window.location.hash.replace(/^#/, "");
+      if (hash && key.split("|").includes(hash)) {
+        setActiveId(hash);
+        return;
+      }
+      syncFromScroll();
+    };
+
+    applyHash();
+
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(() => {
+        syncFromScroll();
+        ticking = false;
+      });
+    };
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+    window.addEventListener("hashchange", applyHash);
+
+    // Re-sync after images/layout settle.
+    const timeouts = [100, 400, 1000].map((ms) => window.setTimeout(syncFromScroll, ms));
+
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+      window.removeEventListener("hashchange", applyHash);
+      timeouts.forEach((id) => window.clearTimeout(id));
+    };
+  }, [key, syncFromScroll]);
+
+  return { activeId, setActiveId };
 }
 
 export function TableOfContents({ items, className }: TableOfContentsProps) {
   const t = useTranslations("Temple.toc");
-  const activeId = useActiveSection(items.map((item) => item.id));
+  const ids = items.map((item) => item.id);
+  const { activeId, setActiveId } = useActiveSection(ids);
+
   if (items.length === 0) return null;
+
+  const onNavigate = (id: string) => (event: MouseEvent<HTMLAnchorElement>) => {
+    event.preventDefault();
+    const el = document.getElementById(id);
+    if (!el) return;
+
+    setActiveId(id);
+    const top = window.scrollY + el.getBoundingClientRect().top - SCROLL_OFFSET + 1;
+    window.history.pushState(null, "", `#${id}`);
+    window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+  };
 
   const list = (
     <ul className="space-y-1">
@@ -70,12 +135,13 @@ export function TableOfContents({ items, className }: TableOfContentsProps) {
           <li key={item.id}>
             <a
               href={`#${item.id}`}
+              onClick={onNavigate(item.id)}
               aria-current={active ? "location" : undefined}
               className={cn(
                 "block rounded-md border-l-2 px-3 py-1.5 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50",
                 active
                   ? "border-primary bg-light-orange font-medium text-dark-saffron"
-                  : "border-transparent text-secondary-text hover:text-primary-text"
+                  : "border-transparent text-secondary-text hover:bg-cream hover:text-primary-text"
               )}
             >
               {item.label}
@@ -105,8 +171,8 @@ export function TableOfContents({ items, className }: TableOfContentsProps) {
         </AccordionItem>
       </Accordion>
 
-      {/* Desktop: sticky sidebar */}
-      <div className="sticky top-24 hidden rounded-card border border-border bg-white p-4 shadow-card lg:block">
+      {/* Desktop sidebar card (parent aside is sticky) */}
+      <div className="hidden max-h-[calc(100vh-7rem)] overflow-y-auto rounded-card border border-border bg-white p-4 shadow-card lg:block">
         <p className="mb-2 flex items-center gap-2 px-3 text-xs font-semibold uppercase tracking-wide text-secondary-text">
           <List className="size-4 text-primary" aria-hidden="true" />
           {t("title")}

@@ -48,7 +48,7 @@ export default async function KumbhMelaPage({ params }: LocaleParams) {
         size="compact"
         title={t("Kumbh.title")}
         subtitle={t("Kumbh.subtitle")}
-        image="/images/kumbh-mela/common/cover.svg"
+        image="/images/kumbh-mela/common/cover.jpg"
       />
       <div className="mx-auto max-w-7xl space-y-14 px-4 py-8 sm:px-6 lg:px-8">
         <Breadcrumb items={[{ label: t("Kumbh.title") }]} />

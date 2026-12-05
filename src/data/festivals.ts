@@ -26,11 +26,11 @@ export interface Festival {
 }
 
 const img = (slug: string) => ({
-  coverImage: `/images/festivals/${slug}/cover.svg`,
+  coverImage: `/images/festivals/${slug}/cover.jpg`,
   gallery: [
-    `/images/festivals/${slug}/cover.svg`,
-    `/images/festivals/${slug}/gallery-01.svg`,
-    `/images/festivals/${slug}/gallery-02.svg`,
+    `/images/festivals/${slug}/cover.jpg`,
+    `/images/festivals/${slug}/gallery-01.jpg`,
+    `/images/festivals/${slug}/gallery-02.jpg`,
   ],
 });
 

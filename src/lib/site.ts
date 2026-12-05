@@ -9,7 +9,7 @@ export const siteConfig = {
   name: siteName,
   tagline: siteTagline,
   url: siteUrl,
-  ogImage: "/images/common/hero.svg",
+  ogImage: "/images/common/hero.jpg",
   social: {
     whatsapp: "https://wa.me/",
     instagram: "https://www.instagram.com/",
