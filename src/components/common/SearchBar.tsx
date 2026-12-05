@@ -44,8 +44,8 @@ export function SearchBar({
       </label>
       <Search
         className={cn(
-          "pointer-events-none absolute left-3.5 size-4 text-secondary-text",
-          !isHeader && "left-4 size-5"
+          "pointer-events-none absolute top-1/2 z-[1] size-4 -translate-y-1/2 text-secondary-text",
+          isHeader ? "left-3" : "left-4 size-5"
         )}
         aria-hidden="true"
       />
@@ -58,9 +58,8 @@ export function SearchBar({
         placeholder={placeholder ?? t("placeholder")}
         autoComplete="off"
         className={cn(
-          "pl-10",
           isHeader
-            ? "h-9 rounded-full border-border bg-white px-3 text-sm placeholder:text-secondary-text/80"
+            ? "h-9 rounded-full border-border bg-white py-0 pl-9 pr-3 text-sm placeholder:text-secondary-text/80"
             : "h-14 rounded-full pl-12 pr-32 text-base shadow-soft"
         )}
       />
